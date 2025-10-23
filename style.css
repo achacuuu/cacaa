@@ -1,0 +1,123 @@
+/* Gaya Dasar (Warna Latar Belakang dan Font) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #484848; /* Latar belakang gelap */
+    color: #f5f0f0; /* Teks putih */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #B3B3B3;
+    margin-top: 0;
+}
+
+/* Konten Utama */
+.main-content {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Tata Letak Grid (untuk 2 kolom) */
+.music-grid-container {
+    display: grid;
+    /* Membuat grid responsif: 2 kolom untuk desktop, 1 kolom untuk mobile */
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); 
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+/* Kartu Lagu */
+.music-card {
+    background-color: #646262; /* Warna abu-abu gelap untuk kartu */
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(93, 93, 93, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #333333;
+}
+
+.album-cover {
+    width: 60px; /* Ukuran gambar cover */
+    height: 60px; /* Ukuran gambar cover */
+    border-radius: 50%; /* Membuat gambar cover menjadi bulat */
+    margin-right: 15px;
+    object-fit: cover; /* Memastikan gambar mengisi area tanpa terdistorsi */
+    flex-shrink: 0; /* Mencegah gambar menyusut */
+}
+
+.song-info {
+    flex-grow: 1;
+}
+
+.song-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none; /* Menghilangkan garis bawah link */
+    display: block; /* Agar bisa mengambil seluruh lebar */
+}
+
+.song-artist {
+    color: #B3B3B3;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.song-title:hover {
+    color: #999e9b; /* Efek hover seperti warna Spotify */
+}
+
+/* Alasan Suka */
+.alasan-label {
+    font-weight: bold;
+    color: #fafafa; /* Hijau khas Spotify */
+    margin-bottom: 5px;
+}
+
+.alasan-suka {
+    font-size: 0.95em;
+    color: #E0E0E0;
+    margin-top: 0;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #636262;
+    color: #777;
+    font-size: 0.8em;
+}
+
+/* Media Query untuk Layar Kecil */
+@media (max-width: 600px) {
+    .music-grid-container {
+        /* Hanya 1 kolom untuk ponsel */
+        grid-template-columns: 1fr; 
+    }
+    .header h1 {
+        font-size: 2em;
+    }
+}
